@@ -80,7 +80,7 @@ Each answer classified as an Objective, Function or Constraint.
 
 ## Problem Definition Version 1.1
 
-Design a simple, low-cost and efficient semi-automatic food washing machine for households and small food businesses. The machine should be user-friendly, use safe materials, and reduce manual effort while giving more consistent washing than hand washing. Water must be kept away from all electrical components.
+Design a simple, low-cost and efficient semi-automatic food washing machine for households and small food businesses. The machine should be user-friendly,  made using use safe materials and reduce manual effort while giving more consistent washing than hand washing. Water must be kept away from all electrical components.
 
 ---
 
@@ -89,15 +89,14 @@ Design a simple, low-cost and efficient semi-automatic food washing machine for 
 
 ## Problem Definition Version 1.2
 
-Design a simple, low-cost and efficient semi-automatic food washing machine for households and small food businesses. The machine should be user-friendly, use safe materials, and reduce manual effort while giving more consistent washing than hand washing. Water must be kept away from all electrical components.
 
 The design must meet these constraints:
 
-- Budget: under Rs. 3500
-- Weight: under 4 kg
-- Size: around 1.5 cubic feet
-- Maximum load: 1.5 kg of food items
-- Wash cycle time: set by the user
+ Budget: under Rs. 3500
+Weight: under 4 kg
+ Size: around 1.5 cubic feet
+Maximum load: 1.5 kg of food items
+Wash cycle time: set by the user
 
 ---
 
@@ -107,15 +106,8 @@ The design must meet these constraints:
 
 ## Problem Definition Version 1.3
 
-Design a simple, low-cost and efficient semi-automatic food washing machine for households and small food businesses. The machine should be user-friendly, use safe materials, and reduce manual effort while giving more consistent washing than hand washing. Water must be kept away from all electrical components.
 
-The design must meet these constraints:
 
-- Budget: under Rs. 3500
-- Weight: under 4 kg
-- Size: around 1.5 cubic feet
-- Maximum load: 1.5 kg of food items
-- Wash cycle time: set by the user
 
 The machine must perform these functions:
 
