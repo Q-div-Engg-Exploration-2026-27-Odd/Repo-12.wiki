@@ -1,0 +1,21 @@
+| TEAM5 | **Functions from User Perspective** | **Functions from Designer Perspective** |
+| :---: | :---: | :---: |
+| 1 | Start the washing process | Provide a start button and control system |
+| 2 | Know how much food is loaded | Add a sensor to measure the food load |
+| 3 | Wash the food properly | Design water jets/nozzles and water circulation |
+| 4 | Know the machine status | Provide LED indicators/display |
+| 5 | Avoid damaging the food | Control water pressure and washing intensity |
+| 6 | Set the washing time | Provide an adjustable timer |
+| 7 | Reduce water wastage | Use controlled water flow and an optimized washing cycle |
+| 8 | Use the machine easily | Use simple buttons and automatic operation |
+| 9 | Load the food easily | Provide a wide basket for loading food |
+| 10 | Know the amount of food loaded | Install a weight-sensing system |
+| 11 | Know when washing is complete | Provide a buzzer to indicate washing completion |
+| 12 | Stop the machine during an emergency | Provide an emergency-stop button |
+| 13 | Use different washing modes | Provide Mode 1 for salt-water washing and Mode 2 for fresh-water rinsing |
+| 14 | Stop the machine automatically | Program automatic shutdown after the washing cycle |
+| 15 | Observe the washing process easily | Provide a transparent chamber |
+| 16 | Place the food safely in the basket | Provide a basket and lid with a safety lock |
+| 17 | Wash food automatically | Use an Arduino for automatic washing and control |
+| 18 | Reduce user effort | Automate the complete washing process |
+| 19 | Empty water easily after washing | Add a drain valve for removing used water |
