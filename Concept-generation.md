@@ -33,3 +33,15 @@
 | 5 | **Motor mechanism** | Servo motor | Stepper motor | Gear motor | DC motor |
 | 6 | **Lid Type** | Transparent acrylic lid | Removable lid | Hinged lid | Sliding lid |
 | 7 | **Indication after completion** | Alarm | LCD display | LED | Buzzer |
+
+## Activity - 3 : Morphological Chart
+
+| Serial No. | **Subfunctions** | **Means 1** | **Means 2** | **Means 3** | **Means 4** |
+|:---:|:---|:---:|:---:|:---:|:---:|
+| 1 | **To Hold Fruits and Vegetables** | 🖼️ Image | 🖼️ Image | 🖼️ Image | 🖼️ Image |
+| 2 | **To Wash the Food Items** | 🖼️ Image | 🖼️ Image | 🖼️ Image | 🖼️ Image |
+| 3 | **To Store Water** | 🖼️ Image | 🖼️ Image | 🖼️ Image | 🖼️ Image |
+| 4 | **Rotation of Water in the Storage Box** | 🖼️ Image | 🖼️ Image | 🖼️ Image | 🖼️ Image |
+| 5 | **Motor Mechanism** | 🖼️ Image | 🖼️ Image | 🖼️ Image | 🖼️ Image |
+| 6 | **Lid Type** | 🖼️ Image | 🖼️ Image | 🖼️ Image | 🖼️ Image |
+| 7 | **Indication After Completion** | 🖼️ Image | 🖼️ Image | 🖼️ Image | 🖼️ Image |
