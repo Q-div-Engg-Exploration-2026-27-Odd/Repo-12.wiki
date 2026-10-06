@@ -65,17 +65,9 @@ flowchart TB
     G --> G1["Emergency button to stop washing"]
     G1 --> G2["Check lid is closed before starting"]
 ```
-# 4.3 Morphological Chart
+## 4.3 Morphological chart
+<img width="1599" height="654" alt="image" src="https://github.com/user-attachments/assets/0971e909-a1b3-4d17-aaa3-a463f059da49" />
 
-| **Serial No.** | **Subfunctions** | **Concept 1** | **Concept 2** | **Concept 3** | **Concept 4** |
-|:---:|:---|:---:|:---:|:---:|:---:|
-| 1 | **To hold fruits and vegetables** | <img src="images/rotating-basket.jpg" width="120"><br>Rotating Basket | <img src="images/fixed-basket.jpg" width="120"><br>Fixed Basket | <img src="images/rotating-drum.jpg" width="120"><br>Rotating Drum | <img src="images/mesh-conveyor.jpg" width="120"><br>Mesh Conveyor Belt |
-| 2 | **To wash the food items** | <img src="images/rotating-water.jpg" width="120"><br>Rotating Basket + Water | <img src="images/air-bubble.jpg" width="120"><br>Air Bubble Wash | <img src="images/spray-nozzle.jpg" width="120"><br>Spray Nozzles | <img src="images/water-spray.jpg" width="120"><br>Water Sprays |
-| 3 | **To store water** | <img src="images/dual-tank.jpg" width="120"><br>Dual Tank | <img src="images/plastic-tank.jpg" width="120"><br>Plastic Tank | <img src="images/steel-tank.jpg" width="120"><br>Stainless Steel Tank | <img src="images/collector-tank.jpg" width="120"><br>Collector Tank |
-| 4 | **Mechanism for moving food** | <img src="images/rotary-paddle.jpg" width="120"><br>Rotary Paddle | <img src="images/conveyor-roller.jpg" width="120"><br>Conveyor Roller | <img src="images/water-pump.jpg" width="120"><br>DC Water Pump | <img src="images/circular-blade.jpg" width="120"><br>Circular Saw Blade |
-| 5 | **Motor mechanism** | <img src="images/servo-motor.jpg" width="120"><br>Servo Motor | <img src="images/stepper-motor.jpg" width="120"><br>Stepper Motor | <img src="images/gear-motor.jpg" width="120"><br>Gear Motor | <img src="images/dc-motor.jpg" width="120"><br>DC Motor |
-| 6 | **Lid Type** | <img src="images/acrylic-lid.jpg" width="120"><br>Transparent Acrylic Lid | <img src="images/removable-lid.jpg" width="120"><br>Removable Lid | <img src="images/hinged-lid.jpg" width="120"><br>Hinged Lid | <img src="images/sliding-lid.jpg" width="120"><br>Sliding Lid |
-| 7 | **Indication after completion** | <img src="images/alarm.jpg" width="120"><br>Alarm | <img src="images/lcd.jpg" width="120"><br>LCD Display | <img src="images/led.jpg" width="120"><br>LED | <img src="images/buzzer.jpg" width="120"><br>Buzzer |
 
 ## 4.4 Concept Design
 
