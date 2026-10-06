@@ -18,7 +18,7 @@
 | 15 | Observe the washing process easily | Provide a transparent chamber |
 | 16 | Place the food safely in the basket | Provide a basket and lid with a safety lock |
 | 17 | Wash food automatically | Use an Arduino for automatic washing and control |
-| 18 | Reduce user effort | Automate the complete washing process |
+| 18 |Move the food smoothly| Provide a motorized food-grade conveyor roller |
 | 19 | Empty water easily after washing | Add a drain valve for removing used water |
 
 
@@ -29,7 +29,7 @@
 | 1 | **To hold fruits and vegetables** | Rotating basket | Fixed basket | Rotating drum | Mesh conveyor belt |
 | 2 | **To wash the food items** | Rotating basket + water | Air bubble wash | Spray nozzles | Water sprays |
 | 3 | **To store water** | Dual tank | Plastic tank | Stainless steel tank | Collector tank |
-| 4 | **Rotating of water in storage box** | Rotatory paddle switch | Agitator | DC water pump | Circular saw blade |
+| 4 | **Mechanism for moving food** | Rotatory paddle switch | conveyor roller | DC water pump | Circular saw blade |
 | 5 | **Motor mechanism** | Servo motor | Stepper motor | Gear motor | DC motor |
 | 6 | **Lid Type** | Transparent acrylic lid | Removable lid | Hinged lid | Sliding lid |
 | 7 | **Indication after completion** | Alarm | LCD display | LED | Buzzer |
