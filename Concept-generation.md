@@ -45,3 +45,47 @@
 | 5 | **Motor Mechanism** | 🖼️ Image | 🖼️ Image | 🖼️ Image | 🖼️ Image |
 | 6 | **Lid Type** | 🖼️ Image | 🖼️ Image | 🖼️ Image | 🖼️ Image |
 | 7 | **Indication After Completion** | 🖼️ Image | 🖼️ Image | 🖼️ Image | 🖼️ Image |
+
+## Function Tree – Food Washing Machine
+
+```mermaid
+flowchart TB
+
+    A["FOOD WASHING MACHINE"]
+
+    A --> B["Loading Of Food"]
+    A --> C["Control Washing"]
+    A --> D["Supply Of Water"]
+    A --> E["Washing Of Food"]
+    A --> F["Indications"]
+    A --> G["Ensure Safety"]
+
+    %% Loading Of Food
+    B --> B1["Place the Food in basket"]
+    B1 --> B2["Sense the weight of food placed"]
+    B2 --> B3["Display the weight on screen"]
+
+    %% Control Washing
+    C --> C1["Start when start button is pressed"]
+    C1 --> C2["Indicate if overloaded"]
+    C2 --> C3["Adjust the washing time"]
+    C3 --> C4["Automatic shutdown after washing"]
+
+    %% Supply Of Water
+    D --> D1["Supply water through nozzles"]
+    D1 --> D2["Circulate water in basket"]
+    D2 --> D3["Remove water after washing"]
+
+    %% Washing Of Food
+    E --> E1["Mode 1: Wash with salt water"]
+    E1 --> E2["Mode 2: Wash with freshwater"]
+    E2 --> E3["Use air pressure to wash"]
+
+    %% Indications
+    F --> F1["Indicate if overloaded"]
+    F1 --> F2["Indicate through buzzer after completing"]
+    F2 --> F3["Indicate mode of washing"]
+
+    %% Ensure Safety
+    G --> G1["Emergency button to stop washing"]
+    G1 --> G2["Check lid is closed before starting"]
