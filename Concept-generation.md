@@ -1,3 +1,4 @@
+# Functions from user perspective and designer perspective
 | TEAM5 | **Functions from User Perspective** | **Functions from Designer Perspective** |
 | :---: | :---: | :---: |
 | 1 | Start the washing process | Provide a start button and control system |
@@ -19,3 +20,16 @@
 | 17 | Wash food automatically | Use an Arduino for automatic washing and control |
 | 18 | Reduce user effort | Automate the complete washing process |
 | 19 | Empty water easily after washing | Add a drain valve for removing used water |
+
+
+# CONCEPT DESIGN
+
+| Serial No. | **Subfunctions** | **Concept 1** | **Concept 2** | **Concept 3** | **Concept 4** |
+|:----------:|:-----------------|:-------------:|:-------------:|:-------------:|:-------------:|
+| 1 | **To hold fruits and vegetables** | Rotating basket | Fixed basket | Rotating drum | Mesh conveyor belt |
+| 2 | **To wash the food items** | Rotating basket + water | Air bubble wash | Spray nozzles | Water sprays |
+| 3 | **To store water** | Dual tank | Plastic tank | Stainless steel tank | Collector tank |
+| 4 | **Rotating of water in storage box** | Rotatory paddle switch | Agitator | DC water pump | Circular saw blade |
+| 5 | **Motor mechanism** | Servo motor | Stepper motor | Gear motor | DC motor |
+| 6 | **Lid Type** | Transparent acrylic lid | Removable lid | Hinged lid | Sliding lid |
+| 7 | **Indication after completion** | Alarm | LCD display | LED | Buzzer |
