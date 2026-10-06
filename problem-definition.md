@@ -3,20 +3,19 @@
 
 ## 3. Problem Definition
 
-### Problem Statement
 
-Design a food washing machine which is able to wash food cleanly. The machine should be user-friendly. It should wash the items in 2 modes: a) using salt water, b) using pure water *(text cut off in photo, please verify)*.
 
-- Salt water must be used as a method of sanitization.
-- The machine must hold up to 1.5 kg of food items.
-- When too many items are loaded, the machine should sense it and give a warning.
-- Cleaning should take place using a rotating brush and also using the air bubble method.
-- The rotating brush must be driven by a motor, and the air bubbles by an air pump.
-- The machine should indicate completion of the process using a buzzer (controlled by Arduino).
-- The time of one washing cycle must be controlled by the user.
-- The weight of the model should be under 4 kg and the size around 1.5 cubic feet.
-- The budget of making this project must be under Rs. 3500.
-- There should be a button to stop the process manually in case of emergencies.
+Design a food washing machine which is able to wash food cleanly. The machine should be user-friendly. It should wash the items in 2 modes: a) using salt water, b) using pure water 
+Salt water must be used as a method of sanitization.
+ The machine must hold up to 1.5 kg of food items.
+When too many items are loaded, the machine should sense it and give a warning.
+Cleaning should take place using a rotating brush and also using the air bubble method.
+The rotating brush must be driven by a motor and the air bubbles by an air pump.
+ The machine should indicate completion of the process using a buzzer (controlled by Arduino).
+The time of one washing cycle must be controlled by the user.
+ The weight of the model should be under 4 kg and the size around 1.5 cubic feet.
+The budget of making this project must be under Rs. 3500.
+ There should be a button to stop the process manually in case of emergencies.
 
 ---
 
@@ -36,7 +35,7 @@ Design a food washing machine which is able to wash food cleanly. The machine sh
 | 10 | Does it remove pesticides completely? | No, it can reduce some surface contaminants but cannot completely remove pesticides |
 | 11 | Does it indicate the completion of one wash cycle? | Yes, it will indicate using a buzzer |
 | 12 | Are the materials used safe? | Yes |
-| 13 | What is the volume of water required for washing the vegetables? | *(answer not filled in yet)* |
+| 13 | What is the volume of water required for washing the vegetables? | 2 to 5 liters of water |
 | 14 | How is it better than washing by hand? | It can reduce manual effort and provide more consistent washing |
 | 15 | Who are the target users? | Households, small food businesses and similar users |
 | 16 | What is the weight of the machine? | 4 kg |
@@ -65,7 +64,7 @@ Each answer classified as an Objective, Function or Constraint.
 | 10 | Reduces surface contaminants, not pesticides completely | | ✅ | |
 | 11 | Buzzer indicates completion | | ✅ | |
 | 12 | Safe materials | ✅ | | |
-| 13 | Water volume required | ✅ | | |
+| 13 | Water volume required |  | |✅ |
 | 14 | Reduces manual effort, consistent washing | ✅ | | |
 | 15 | Target users: households, small food businesses | ✅ | ✅ | |
 | 16 | Weight 4 kg | | | ✅ |
