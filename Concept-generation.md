@@ -21,32 +21,7 @@
 | 18 |Move the food smoothly| Provide a motorized food-grade conveyor roller |
 | 19 | Empty water easily after washing | Add a drain valve for removing used water |
 
-
-## Activity - 3 : Morphological Chart
-
-| Serial No. | **Subfunctions** | **Means 1** | **Means 2** | **Means 3** | **Means 4** |
-|:---:|:---|:---:|:---:|:---:|:---:|
-| 1 | **To Hold Fruits and Vegetables** | 🖼️ Image | 🖼️ Image | 🖼️ Image | 🖼️ Image |
-| 2 | **To Wash the Food Items** | 🖼️ Image | 🖼️ Image | 🖼️ Image | 🖼️ Image |
-| 3 | **To Store Water** | 🖼️ Image | 🖼️ Image | 🖼️ Image | 🖼️ Image |
-| 4 | **Rotation of Water in the Storage Box** | 🖼️ Image | 🖼️ Image | 🖼️ Image | 🖼️ Image |
-| 5 | **Motor Mechanism** | 🖼️ Image | 🖼️ Image | 🖼️ Image | 🖼️ Image |
-| 6 | **Lid Type** | 🖼️ Image | 🖼️ Image | 🖼️ Image | 🖼️ Image |
-| 7 | **Indication After Completion** | 🖼️ Image | 🖼️ Image | 🖼️ Image | 🖼️ Image |
-
-# CONCEPT DESIGN
-
-| Serial No. | **Subfunctions** | **Concept 1** | **Concept 2** | **Concept 3** | **Concept 4** |
-|:----------:|:-----------------|:-------------:|:-------------:|:-------------:|:-------------:|
-| 1 | **To hold fruits and vegetables** | Rotating basket | Fixed basket | Rotating drum | Mesh conveyor belt |
-| 2 | **To wash the food items** | Rotating basket + water | Air bubble wash | Spray nozzles | Water sprays |
-| 3 | **To store water** | Dual tank | Plastic tank | Stainless steel tank | Collector tank |
-| 4 | **Mechanism for moving food** | Rotatory paddle switch | conveyor roller | DC water pump | Circular saw blade |
-| 5 | **Motor mechanism** | Servo motor | Stepper motor | Gear motor | DC motor |
-| 6 | **Lid Type** | Transparent acrylic lid | Removable lid | Hinged lid | Sliding lid |
-| 7 | **Indication after completion** | Alarm | LCD display | LED | Buzzer |
-
-## Function Tree – Food Washing Machine
+## 4.2 Function Tree – Food Washing Machine
 
 ```mermaid
 flowchart TB
