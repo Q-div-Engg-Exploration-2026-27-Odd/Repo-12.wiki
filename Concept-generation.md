@@ -1,4 +1,4 @@
-# Functions from user perspective and designer perspective
+# 4.1 Establishing Functions
 | TEAM5 | **Functions from User Perspective** | **Functions from Designer Perspective** |
 | :---: | :---: | :---: |
 | 1 | Start the washing process | Provide a start button and control system |
