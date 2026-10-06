@@ -119,3 +119,49 @@ The machine must perform these functions:
 - Control the pump, motor and buzzer using an Arduino
 - Provide a manual emergency stop button
 - Reduce surface contaminants (it will not completely remove pesticides)
+
+3.3 Identify Client's Objectives
+
+No.| Client's Objectives
+1| To provide a simple, low-cost and efficient method for washing food items.
+2| To reduce manual effort involved in washing food items.
+3| To provide consistent and effective washing.
+4| To make the machine user-friendly and semi-automatic.
+5| To use safe materials for washing food items.
+6| To provide the machine for households, small food businesses and similar users.
+7| To reduce surface contaminants from food items through the washing process.
+
+---
+
+3.4 Identify Functions
+
+No.| Functions
+1| To wash food items using salt water.
+2| To wash food items using pure water.
+3| To sense excessive loading and provide a warning.
+4| To clean food items using a rotating brush.
+5| To clean food items using an air-bubble mechanism.
+6| To control the rotating brush using a motor.
+7| To control the air bubbles using an air pump.
+8| To allow the user to adjust the washing time.
+9| To indicate completion of the washing cycle using a buzzer.
+10| To allow the user to stop the machine manually during an emergency.
+11| To control the motor and pump using Arduino.
+12| To prevent water from reaching the electrical components.
+13| To indicate when the machine is overloaded.
+
+---
+
+3.5 Identify Constraints
+
+No.| Constraints
+1| The machine should have a maximum food capacity of 1.5 kg.
+2| The size of the machine should be approximately 1.5 cubic feet.
+3| The weight of the machine should be approximately 4 kg or less.
+4| The total manufacturing cost should be within ₹3500.
+5| The washing cycle duration should be adjustable according to the user's requirement.
+6| The machine should operate in two washing modes: salt water and pure water.
+7| The machine should use a rotating brush and an air pump for cleaning.
+8| Electrical components must be protected from water.
+9| A manual emergency stop button must be provided.
+10| Materials used for the washing chamber should be safe for food contact.
