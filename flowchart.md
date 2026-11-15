@@ -1,66 +1,45 @@
-<div class="node start">START</div>
-<div class="arrow">↓</div>
 
-<div class="node">Initialize System</div>
-<div class="arrow">↓</div>
+# Automated Food Washing Machine
+### (Using Salt Water)
 
-<div class="node">Check Lid Sensor</div>
-<div class="arrow">↓</div>
+```mermaid
+flowchart TD
 
-<div class="node decision">Is Lid Closed?</div>
+    A([START]) --> B[/Initialize System/]
+    B --> C[/Check Lid Sensor/]
+    C --> D{Is Lid Closed?}
 
-<p class="no">NO → Check Lid Sensor Again</p>
-<div class="arrow">↓</div>
-<p class="yes">YES</p>
+    D -->|YES| E[/Press Start Button/]
+    D -->|NO| C
 
-<div class="node">Press Start Button</div>
-<div class="arrow">↓</div>
+    E --> F[Start DC Motor<br/>Rotate Basket]
+    F --> G[Start Water Pump]
+    G --> H[Spray Salt Water<br/>Through Nozzles]
+    H --> I[Continue Washing]
+    I --> J{Washing Time<br/>Completed?}
 
-<div class="node process">
-    Start DC Motor<br>(Rotate Basket)
-</div>
-<div class="arrow">↓</div>
+    J -->|NO| I
+    J -->|YES| K[Stop Water Pump]
+    K --> L[Stop DC Motor]
+    L --> M([WASHING COMPLETED])
 
-<div class="node process">Start Water Pump</div>
-<div class="arrow">↓</div>
+    F -->|Emergency Pressed| N[Emergency Stop]
+    N --> O[Stop Motor<br/>and Water Pump]
+    O --> P([SYSTEM STOPPED])
 
-<div class="node process">
-    Spray Salt Water<br>Through Nozzles
-</div>
-<div class="arrow">↓</div>
+    classDef start fill:#d5f5c5,stroke:#218838,stroke-width:2px,color:#000
+    classDef process fill:#ffe5a8,stroke:#946200,stroke-width:2px,color:#000
+    classDef decision fill:#e5d5ff,stroke:#6040a0,stroke-width:2px,color:#000
+    classDef operation fill:#cce5ff,stroke:#1769aa,stroke-width:2px,color:#000
+    classDef emergency fill:#ffcaca,stroke:#b52b2b,stroke-width:2px,color:#000
 
-<div class="node process">Continue Washing</div>
-<div class="arrow">↓</div>
+    class A,M,P start
+    class F,G,H,I,K,L,O process
+    class D,J decision
+    class B,C,E operation
+    class N emergency
+```
 
-<div class="node decision">
-    Washing Time Completed?
-</div>
+---
 
-<p class="no">NO → Continue Washing</p>
-<div class="arrow">↓</div>
-<p class="yes">YES</p>
-
-<div class="node process">Stop Water Pump</div>
-<div class="arrow">↓</div>
-
-<div class="node process">Stop DC Motor</div>
-<div class="arrow">↓</div>
-
-<div class="node end">WASHING COMPLETED</div>
-
-<div class="emergency-section">
-    <h3 style="color:#a52a2a; margin:25px;">
-        Emergency Stop Mechanism
-    </h3>
-
-    <div class="node emergency">Emergency Stop</div>
-    <div class="arrow">↓</div>
-
-    <div class="node process">
-        Stop Motor<br>and Water Pump
-    </div>
-    <div class="arrow">↓</div>
-
-    <div class="node end">SYSTEM STOPPED</div>
-</div>
-
+**Automated Food Washing Machine Project**
