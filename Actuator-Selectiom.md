@@ -17,6 +17,25 @@ F = 1.5 × 9.81
 
 F = 14.715 N
 
+# Adapter Selection
+## 1 DC motor
+
+Given:
+Load current:300mA
+Safety Factor:1.2
+number of DC motor:1
+
+Adapter selection=Load current x number of DC motor
+                 = 300mA x 1
+                 = 300mA
+Adapter selection*Safety rating=300mA x 1.2
+                               =360mA
+
+360mA = 0.36A 
+
+Therefore 0.36A @12v Adapter have to be selected of 1 SC
+
+
 Note: This is the vertical weight of the basket and vegetables. It is not the rotational resistance force.
 
 ## Step 2: Rotational Resistance Force Calculation
@@ -255,4 +274,24 @@ Current rating = To be verified
 ### Conclusion:
 
 A 12 V DC mini water pump is proposed for the washing system. Final selection depends on the required flow rate, nozzle pressure, pipe losses and pump datasheet specifications.
+
+# Adapter Selection
+
+## 1 DC MOTOR
+
+Given:
+Number of DC Motor = 1
+Load current for DC motor = 300mA
+
+Adapter selection = Number of DC motor x Load current
+                  = 1 x 300mA
+                  =300mA
+
+Adapter selection x safety factor
+300mA x 1.2
+360mA=0.36A
+
+### Conclusion
+
+Here we select 0.36A @ 12v Adapter for our 1 DC motor. 
 
