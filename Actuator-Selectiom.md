@@ -17,24 +17,6 @@ F = 1.5 × 9.81
 
 F = 14.715 N
 
-# Adapter Selection
-## 1 DC motor
-
-Given:
-Load current:300mA
-Safety Factor:1.2
-number of DC motor:1
-
-Adapter selection=Load current x number of DC motor
-                 = 300mA x 1
-                 = 300mA
-Adapter selection*Safety rating=300mA x 1.2
-                               =360mA
-
-360mA = 0.36A 
-
-Therefore 0.36A @12v Adapter have to be selected of 1 SC
-
 
 Note: This is the vertical weight of the basket and vegetables. It is not the rotational resistance force.
 
